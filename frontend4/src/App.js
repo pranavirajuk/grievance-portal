@@ -3,7 +3,7 @@ import axios from 'axios';
 import jsPDF from 'jspdf';
 import './App.css';
 
-const API = 'http://127.0.0.1:8000/api';
+const API = 'https://grievance-portal-evat.onrender.com/api';
 
 const DEPTS = ['Water Supply', 'Roads', 'Health', 'Education', 'Revenue', 'Electricity'];
 const PRIORITIES = ['Urgent', 'High', 'Medium', 'Low'];
